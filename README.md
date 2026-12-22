@@ -1,10 +1,16 @@
 # 从亚马逊运营到独立站
 
+> **先做这一页　[10K 也能放进口袋，为什么还会有人买 5K？](guide/07-power-bank.md)**
+>
+> 用 10 分钟读两位买家的自述，选一个人、一个需求和一个主卖点，写出一张卖点图的拍摄要求。正文有中文转述，写完再展开参考思路。
+
+## 独立站复盘
+
 **同样是零付款，先去找人、换页面，还是查结账？**
 
 想象两个人打开 Wonderpost 圣诞视频站。一位想在浏览器里马上体验一次模拟来电，另一位想买一份会念名字的礼物。前一位接完免费来电就走了，可能很满意。后一位选好套餐却没付钱，值得单独查。把两人放在同一张转化表里，下一步很容易做反。
 
-[下载中文导读 PDF，离线读](https://github.com/wangqingyi98/operator-reading-notes/raw/refs/heads/main/output/pdf/field-notes.pdf)　·　[直接预览 PDF](output/pdf/field-notes.pdf)　·　[项目复盘原文](https://github.com/wangqingyi98/holiday-video-notes/blob/main/REVIEW-2026-12-21.md)
+[下载第 01–06 篇中文导读 PDF，离线读](https://github.com/wangqingyi98/operator-reading-notes/raw/refs/heads/main/output/pdf/field-notes.pdf)　·　[预览第 01–06 篇 PDF](output/pdf/field-notes.pdf)　·　[项目复盘原文](https://github.com/wangqingyi98/holiday-video-notes/blob/main/REVIEW-2026-12-21.md)
 
 ## 早上有 20 分钟，先读这三段
 
@@ -37,6 +43,7 @@
 | [04　免费页没人点购买，就该降价吗？](guide/04-funnel.md) | 两条访问路径，检查那个「0」到底覆盖了谁 |
 | [05　广告出了单，卖的是哪款，多赚了多少？](guide/05-amazon.md) | 算一遍跨规格订单的贡献，再核对首页顶部两个比例的分母 |
 | [06　怎么知道 AI 学会了我的判断？](guide/06-practice.md) | 同一现象下做相反决策的练习，以及可复制的自测题 |
+| [07　5000 和 10000 毫安，买家到底在比什么？](guide/07-power-bank.md) | 从两条评论写出一张卖点图的需求，附参考思路和可复制的模板 |
 
 ## 读完留一行
 
