@@ -82,4 +82,4 @@ B 拿 10K 和过去的 20K 比，已经觉得轻了。口袋图只能说明装�
 site:reddit.com "5k" "10k" "MagSafe" "weight" "carry" 5000 10000 why chose thin iPhone attached
 ```
 
-[返回学习首页](../README.md)　·　[上一篇 · 用反例检验判断](06-practice.md)
+[返回学习首页](../README.md)　·　[上一篇 · 用反例检验判断](06-practice.md)　·　[下一篇 · 父亲节礼物词](08-fathers-day.md)
